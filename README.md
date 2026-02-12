@@ -155,12 +155,8 @@ Where:
 Binary Cross-Entropy Loss was implemented:
 
 
+Loss = - mean(y log(y_hat) + (1 - y) log(1 - hat{y}))
 
-\\\[
-
-Loss = - mean(y log(\\hat{y}) + (1 - y) log(1 - \\hat{y}))
-
-\\]
 
 
 
